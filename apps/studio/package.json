@@ -1,0 +1,23 @@
+{
+  "name": "@portfolio/studio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "sanity dev --port 3333",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sanity/code-input": "^5.2.1",
+    "@sanity/vision": "^3.65.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sanity": "^3.65.1",
+    "styled-components": "^6.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "typescript": "^5.5.3"
+  }
+}

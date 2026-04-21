@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import "../theme.css";
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.serif-italic {
+  font-family: var(--font-newsreader);
+  font-style: italic;
+}
+
+.hero-name {
+  font-size: var(--font-size-hero);
+  line-height: 0.8;
+  letter-spacing: var(--letter-spacing-hero);
+}
+
+@media (max-width: 768px) {
+  .hero-name {
+    font-size: var(--font-size-hero-mobile);
+  }
+}
