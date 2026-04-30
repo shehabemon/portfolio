@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     default: "Shehab Emon",
     template: "%s — Shehab Emon",
   },
-  description: "Design-led product engineer crafting thoughtful digital experiences.",
+  description: "Design-led frontend engineer crafting thoughtful digital experiences.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Shehab Emon",
     short_name: "Shehab",
-    description: "Design-led product engineer crafting thoughtful digital experiences.",
+    description: "Design-led frontend engineer crafting thoughtful digital experiences.",
     start_url: "/",
     display: "standalone",
     background_color: "#f9f9f8",
